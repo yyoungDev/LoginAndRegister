@@ -1,0 +1,29 @@
+body{
+    padding: 50px;
+}
+
+.container_register{
+    max-width: 600px;
+    margin: 0 auto;
+    padding: 50px;
+    box-shadow: rgba(100, 100, 111, 0.2) 0px 7px 29px 0px;
+}
+
+.form-register{
+    margin-bottom: 30px;
+}
+
+.container_login{
+    max-width: 600px;
+    margin: 0 auto;
+    padding: 50px;
+    box-shadow: rgba(100, 100, 111, 0.2) 0px 7px 29px 0px;
+}
+
+.form-control{
+    margin-bottom: 30px;
+}
+
+
+
+
